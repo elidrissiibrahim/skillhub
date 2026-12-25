@@ -73,8 +73,7 @@ require_once "db.php";
                 </div>
                 <div>
                     <label for="duree" class="block font-medium text-gray-700 mb-2">Durée</label>
-                    <input type="text" id="duree" name="duree"
-                        class="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <input type="number" id="duree" name="duree" min="1" class="w-full border border-gray-300 rounded-lg p-3">
                 </div>
 
                 <div>
